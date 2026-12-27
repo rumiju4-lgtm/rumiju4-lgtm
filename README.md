@@ -6,6 +6,16 @@ Dhaka, Bangladesh (UTC+6) · Open to full-time remote roles · [LinkedIn](https:
 
 I build software for the people who plan production, manage stock and reconcile sales. Over 13 years in enterprise software, I’ve worked on both sides of those workflows, from C# APIs to the SQL queries behind factory reports.
 
+## Selected work from private projects
+
+| Focus | What I worked on |
+| --- | --- |
+| **Manufacturing ERP** | Built ASP.NET workflows to track materials between departments, control who can update records and generate operational reports. |
+| **Production planning & database engineering** | Developed SQL Server data pipelines and scheduling logic for cutting and sewing. Tuned update queries and added indexes to support production planning. |
+| **AI email automation** | Integrated Python mailbox processing with reply templates and rules so staff can review routine responses. Added recovery steps for failed deliveries. |
+| **E-commerce backend** | Worked on Python APIs for browsing products, managing addresses and reviewing carts, along with language model integration. |
+| **Factory analytics design** | Mapped the journey from order to shipment and defined the metrics and data sources needed to identify production delays. |
+
 ## Public projects
 
 ### [Order Management Microservice](https://github.com/rumiju4-lgtm/Order-Management-Microservice) · C# / .NET 8 / SQL Server
