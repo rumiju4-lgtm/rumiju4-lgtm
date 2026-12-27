@@ -6,7 +6,7 @@ Dhaka, Bangladesh (UTC+6) · Open to full-time remote roles · [LinkedIn](https:
 
 I build software for the people who plan production, manage stock and reconcile sales. Over 13 years in enterprise software, I’ve worked on both sides of those workflows, from C# APIs to the SQL queries behind factory reports.
 
-## Selected projects
+## Public projects
 
 ### [Order Management Microservice](https://github.com/rumiju4-lgtm/Order-Management-Microservice) · C# / .NET 8 / SQL Server
 
@@ -19,6 +19,10 @@ An order API with a separate gateway. Follow an order from the request model thr
 A bilingual desktop application for FMCG distributors. It connects QR inventory, sales, returns and sales representative reconciliation. The workflow tests cover concurrent sales across workstations, price changes and end-of-day controls.
 
 [English walkthrough](https://github.com/rumiju4-lgtm/DealerFlow/blob/main/README.en.md) · [Database schema](https://github.com/rumiju4-lgtm/DealerFlow/blob/main/dealerflow/schema.sql) · [SQL queries](https://github.com/rumiju4-lgtm/DealerFlow/blob/main/dealerflow/queries.sql) · [Workflow tests](https://github.com/rumiju4-lgtm/DealerFlow/blob/main/tests/test_workflows.py)
+
+### More public work
+
+[Node.js CRUD exercise](https://github.com/rumiju4-lgtm/node-express-sequelize-postgresql) · [DevOps practice](https://github.com/rumiju4-lgtm/evops-practice) · [Online Boutique learning fork](https://github.com/rumiju4-lgtm/microservices-demo) · [All public repositories](https://github.com/rumiju4-lgtm?tab=repositories&type=public)
 
 ## Engineering experience
 
