@@ -46,6 +46,7 @@ A bilingual desktop application for FMCG distributors. It connects QR inventory,
 ![EF Core](badges/ef-core.svg)
 ![ADO.NET](badges/ado-net.svg)
 ![Python](badges/python.svg)
+![FastAPI](badges/fastapi.svg)
 ![JavaScript](badges/javascript.svg)
 ![Node.js](badges/node-js.svg)
 ![Express](badges/express.svg)
