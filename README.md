@@ -1,28 +1,28 @@
-# Senior Database Architect & SQL Performance Engineer
+# Jalal Uddin
 
-Experienced Senior Software Engineer with **10+ years** of experience specializing in high-concurrency database architecture, query optimization, storage design, and zero-downtime database migrations. 
+**Senior Software Engineer · .NET Backend · Database Engineering · Manufacturing ERP**
 
-- 🌍 **Open to:** Senior / Lead Remote Roles (Database Architect, Database Performance Specialist, Principal Backend/DB Engineer)
-- ⚡ **Core Strengths:** High-throughput Query Optimization, Execution Plan Analysis, Index Tuning, Transaction Isolation, Schema Refactoring.
-- 📬 **Contact:** rumijalaluddin4@gamil.com, rumiju4@gmail.com | www.linkedin.com/in/jalalrumi | [Timezone: GMT+6 / Flexible for Global Teams]
+Dhaka, Bangladesh (UTC+6) · Open to full-time remote roles · [LinkedIn](https://www.linkedin.com/in/jalalrumi/)
 
----
+I build software for the people who plan production, manage stock and reconcile sales. Over 13 years in enterprise software, I’ve worked on both sides of those workflows, from C# APIs to the SQL queries behind factory reports.
 
-### 🛠️ Technical Stack & Specialized Capabilities
+## Selected projects
 
-| Category | Enterprise Technologies & Expertise |
-| :--- | :--- |
-| **Relational Databases** | Microsoft SQL Server, PostgreSQL, Oracle DB, MySQL |
-| **Performance Tuning** | Execution Plan Analysis, Index Optimization, Locking/Deadlock Resolution, CTE & Window Functions, Query Profiling |
-| **Database Architecture** | High-Availability Setup, DB Partitioning, Replication, Normalization vs. Strategic Denormalization, ETL & Migration Pipelines |
-| **Application Layer** | C# .NET, ASP.NET Core, Python (Polars/Pandas), ORM Profiling (EF Core, Dapper) |
-| **DevOps & Tools** | Docker, CI/CD for Database Migrations, Git/GitHub, SSMS, Azure SQL |
+### [Order Management Microservice](https://github.com/rumiju4-lgtm/Order-Management-Microservice) · C# / .NET 8 / SQL Server
 
----
+An order API with a separate gateway. Follow an order from the request model through the controller to the Entity Framework Core data layer.
 
-### 🚀 Highlighted Database Optimization Case Studies
-*(Pinned Repositories Below)*
+[Request model](https://github.com/rumiju4-lgtm/Order-Management-Microservice/blob/main/OrderApi/Dtos/CreateOrderDto.cs) · [Orders controller](https://github.com/rumiju4-lgtm/Order-Management-Microservice/blob/main/OrderApi/Controllers/OrdersController.cs) · [Database context](https://github.com/rumiju4-lgtm/Order-Management-Microservice/blob/main/OrderApi/Data/OrderDbContext.cs)
 
-1. **[Enterprise SQL Query Optimization Benchmark](#)**: Optimized real-world multi-million row relational database workloads, reducing query execution times from seconds to sub-milliseconds.
-2. **[High-Concurrency Transaction & Locking Simulation](#)**: Deep-dive analysis on lock escalation, row-versioning (RCSI), and preventing deadlocks under high concurrent write stress.
-3. **[Automated Database Migration & Schema Refactoring Tool](#)**: Production-grade migration suite with rollback mechanisms, validation reporting, and zero-downtime deployment patterns.
+### [DealerFlow](https://github.com/rumiju4-lgtm/DealerFlow) · Python / PostgreSQL
+
+A bilingual desktop application for FMCG distributors. It connects QR inventory, sales, returns and sales representative reconciliation. The workflow tests cover concurrent sales across workstations, price changes and end-of-day controls.
+
+[English walkthrough](https://github.com/rumiju4-lgtm/DealerFlow/blob/main/README.en.md) · [Database schema](https://github.com/rumiju4-lgtm/DealerFlow/blob/main/dealerflow/schema.sql) · [SQL queries](https://github.com/rumiju4-lgtm/DealerFlow/blob/main/dealerflow/queries.sql) · [Workflow tests](https://github.com/rumiju4-lgtm/DealerFlow/blob/main/tests/test_workflows.py)
+
+## Engineering experience
+
+- **Backend development** — I turn production and inventory requirements into C# applications and ASP.NET Web APIs, and mentor developers on implementation and coding standards.
+- **Database engineering** — I design relational schemas, inspect SQL Server execution plans, refine indexes and rewrite queries for stock and production reports.
+- **Manufacturing ERP** — I led the team that built DyeManager for textile and yarn dyeing operations using ASP.NET MVC and Oracle PL/SQL.
+- **AI-assisted development** — I use GitHub Copilot and Codex to draft code, tests and documentation, then check the results against business rules.
