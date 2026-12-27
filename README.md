@@ -34,6 +34,68 @@ A bilingual desktop application for FMCG distributors. It connects QR inventory,
 
 [Node.js CRUD exercise](https://github.com/rumiju4-lgtm/node-express-sequelize-postgresql) · [DevOps practice](https://github.com/rumiju4-lgtm/evops-practice) · [Online Boutique learning fork](https://github.com/rumiju4-lgtm/microservices-demo) · [All public repositories](https://github.com/rumiju4-lgtm?tab=repositories&type=public)
 
+## Technology stack
+
+**Languages & backend**
+
+![C#](badges/csharp.svg)
+![.NET 8](badges/net-8.svg)
+![ASP.NET Core](badges/asp-net-core.svg)
+![ASP.NET MVC](badges/asp-net-mvc.svg)
+![Web API](badges/web-api.svg)
+![EF Core](badges/ef-core.svg)
+![ADO.NET](badges/ado-net.svg)
+![Python](badges/python.svg)
+![JavaScript](badges/javascript.svg)
+![Node.js](badges/node-js.svg)
+![Express](badges/express.svg)
+![Sequelize](badges/sequelize.svg)
+![Windows Forms](badges/windows-forms.svg)
+
+**Databases & SQL**
+
+![SQL Server](badges/sql-server.svg)
+![Azure SQL](badges/azure-sql.svg)
+![Oracle 12c](badges/oracle-12c.svg)
+![PostgreSQL](badges/postgresql.svg)
+![MySQL](badges/mysql.svg)
+![T-SQL](badges/t-sql.svg)
+![PL/SQL](badges/pl-sql.svg)
+
+**Reporting & user interfaces**
+
+![DevExpress](badges/devexpress.svg)
+![Crystal Reports](badges/crystal-reports.svg)
+![RDLC](badges/rdlc.svg)
+![Telerik Kendo UI](badges/telerik-kendo-ui.svg)
+![HTML5](badges/html5.svg)
+![CSS3](badges/css3.svg)
+![Bootstrap](badges/bootstrap.svg)
+![Tailwind CSS](badges/tailwind-css.svg)
+![jQuery](badges/jquery.svg)
+![AJAX](badges/ajax.svg)
+
+**AI & development tools**
+
+![GitHub Copilot](badges/github-copilot.svg)
+![Codex](badges/codex.svg)
+![Prompt Engineering](badges/prompt-engineering.svg)
+![AI Automation](badges/ai-automation.svg)
+![Git](badges/git.svg)
+![GitHub](badges/github.svg)
+![IIS](badges/iis.svg)
+![Windows Server](badges/windows-server.svg)
+
+**Training & practice**
+
+![AWS](badges/aws.svg)
+![Linux](badges/linux.svg)
+![Docker](badges/docker.svg)
+![Kubernetes](badges/kubernetes.svg)
+![Nginx](badges/nginx.svg)
+![CI/CD](badges/ci-cd.svg)
+![Python ML](badges/python-ml.svg)
+
 ## Engineering experience
 
 - **Backend development** — I turn production and inventory requirements into C# applications and ASP.NET Web APIs, and mentor developers on implementation and coding standards.
